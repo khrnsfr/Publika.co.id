@@ -1,0 +1,6 @@
+{
+  "name": "PUBLIKA — Content Planner",
+  "description": "Landing page resmi PUBLIKA, aplikasi Content Planner untuk membantu tim media dan content creator mengelola perencanaan, jadwal, deadline, dan kinerja konten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

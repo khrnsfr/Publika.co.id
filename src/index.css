@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FCFFE0;
+  --color-cream-card: #FFFAD7;
+  --color-lime: #D1E86F;
+  --color-lime-soft: #ECFAAC;
+  --color-berry: #B5175E;
+  --color-berry-hot: #E84C98;
+  --color-aqua: #34C2C1;
+  --color-aqua-soft: #8BFCFA;
+  --color-butter: #FFE152;
+  --color-taupe: #B5B991;
+  --color-dusty-pink: #C691A5;
+  --color-plum-ink: #2B192E;
+  --color-plum-muted: #6E495B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FCFFE0;
+    color: #2B192E;
+    font-family: "Nunito", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #FCFFE0;
+    color: #2B192E;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+/* Font system matching live PUBLIKA application */
+.font-hellprint {
+  font-family: "Alfa Slab One", Georgia, serif;
+  letter-spacing: 0.03em;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-hellprint-shadow {
+  font-family: "Alfa Slab One", Georgia, serif;
+  letter-spacing: 0.03em;
+  text-shadow: 2px 2px rgba(32, 8, 22, 0.32);
+}
+
+.font-lambada {
+  font-family: "Milonga", "Nunito", serif;
+  letter-spacing: 0.01em;
+}
+
+.font-bwp {
+  font-family: "Black And White Picture", "Milonga", cursive;
+  letter-spacing: 0.015em;
+}
+
+.font-silverstone {
+  font-family: "Nunito", system-ui, -apple-system, sans-serif;
+}
+
+.font-welcome {
+  font-family: "Caveat", cursive;
+}
+
+/* Subtle vintage paper dot pattern matching dashboard card texture */
+.vintage-dot-pattern {
+  background-image: radial-gradient(rgba(181, 23, 94, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.publika-card-hover {
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.publika-card-hover:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 18px 36px -14px rgba(181, 23, 94, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .publika-card-hover,
+  .publika-card-hover:hover {
+    transition: none;
+    transform: none;
+  }
+}
